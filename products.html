@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Товары - Grand Wardrobe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Grand Wardrobe</h1>
+            </div>
+            <button class="nav-toggle" aria-label="Меню"><span></span><span></span><span></span></button>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="products.html">Товары</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="contact.html">Контакты</a></li>
+                <li><a href="cart.html" class="cart-link">Корзина <span id="cart-count">0</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="products-page-hero">
+            <h2>Наш ассортимент</h2>
+            <p>Выберите категорию и найдите идеальную одежду для себя и близких</p>
+        </section>
+
+        <section class="categories-showcase">
+            <div class="category-block women">
+                <div class="category-image">
+                    <img src="images/popular/dress.jpg" alt="Женская одежда">
+                </div>
+                <div class="category-content">
+                    <h3>Женская одежда</h3>
+                    <p>Элегантные платья, стильные блузки, удобные джинсы и многое другое для современной женщины</p>
+                    <div class="category-stats">
+                        <span>150+ товаров</span>
+                        <span>от 1 200 ₽</span>
+                    </div>
+                    <a href="catalog-women.html" class="button">Смотреть каталог</a>
+                </div>
+            </div>
+
+            <div class="category-block men">
+                <div class="category-image">
+                    <img src="images/popular/shirt.jpg" alt="Мужская одежда">
+                </div>
+                <div class="category-content">
+                    <h3>Мужская одежда</h3>
+                    <p>Классические костюмы, повседневные рубашки, джинсы и аксессуары для уверенного стиля</p>
+                    <div class="category-stats">
+                        <span>120+ товаров</span>
+                        <span>от 1 500 ₽</span>
+                    </div>
+                    <a href="catalog-men.html" class="button">Смотреть каталог</a>
+                </div>
+            </div>
+
+            <div class="category-block kids">
+                <div class="category-image">
+                    <img src="images/popular/kids-set.jpg" alt="Детская одежда">
+                </div>
+                <div class="category-content">
+                    <h3>Детская одежда</h3>
+                    <p>Яркие и удобные наряды для мальчиков и девочек всех возрастов - от малышей до подростков</p>
+                    <div class="category-stats">
+                        <span>200+ товаров</span>
+                        <span>от 800 ₽</span>
+                    </div>
+                    <a href="catalog-kids.html" class="button">Смотреть каталог</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h2>Grand Wardrobe</h2>
+                <p>Одежда для всей семьи</p>
+            </div>
+            <div class="footer-links">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="products.html">Товары</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-contacts">
+                <h4>Контакты</h4>
+                <p>ИП Радушевская</p>
+                <p>ИНН: 246109323322</p>
+                <p>+7 931 708-03-31</p>
+                <div class="footer-socials">
+                    <a href="#" title="ВКонтакте"><img src="https://img.icons8.com/ios-filled/30/ffffff/vk-circled.png" alt="VK"></a>
+                    <a href="#" title="Telegram"><img src="https://img.icons8.com/ios-filled/30/ffffff/telegram-app.png" alt="Telegram"></a>
+                    <a href="#" title="Instagram"><img src="https://img.icons8.com/ios-filled/30/ffffff/instagram-new.png" alt="Instagram"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Grand Wardrobe. Все права защищены.</p>
+        </div>
+    </footer>
+    <script src="cart.js"></script>
+</body>
+</html>

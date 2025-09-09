@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Grand Wardrobe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Grand Wardrobe</h1>
+            </div>
+            <button class="nav-toggle" aria-label="Меню"><span></span><span></span><span></span></button>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="products.html">Товары</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="contact.html">Контакты</a></li>
+                <li><a href="cart.html" class="cart-link">Корзина <span id="cart-count">0</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-hero">
+            <h2>Свяжитесь с нами</h2>
+            <p>Мы всегда рады ответить на ваши вопросы. Заполните форму или используйте контакты ниже.</p>
+        </section>
+
+        <section class="contact-section">
+            <div class="contact-info-block">
+                <h3>Контакты</h3>
+                <ul class="contact-list">
+                    <li><span>Адрес:</span> г. Примерный, ул. Магазинная, д. 1</li>
+                    <li><span>Телефон:</span> <a href="tel:+79317080331">+7 931 708-03-31</a></li>
+                    <li><span>Email:</span> <a href="mailto:info@example.com">grandwardrobe@gmail.com</a></li>
+                    <li><span>Часы работы:</span> Пн-Пт: 10:00-20:00, Сб-Вс: 11:00-18:00</li>
+                </ul>
+                <div class="contact-socials">
+                    <a href="#" title="ВКонтакте"><img src="https://img.icons8.com/ios-filled/30/2a9d8f/vk-circled.png" alt="VK"></a>
+                    <a href="#" title="Telegram"><img src="https://img.icons8.com/ios-filled/30/2a9d8f/telegram-app.png" alt="Telegram"></a>
+                    <a href="#" title="Instagram"><img src="https://img.icons8.com/ios-filled/30/2a9d8f/instagram-new.png" alt="Instagram"></a>
+                </div>
+            </div>
+            <div class="contact-form-block">
+                <h3>Обратная связь</h3>
+                <form class="contact-form" id="contact-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Ваше имя</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="button">Отправить</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h2>Grand Wardrobe</h2>
+                <p>Одежда для всей семьи</p>
+            </div>
+            <div class="footer-links">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="products.html">Товары</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer-contacts">
+                <h4>Контакты</h4>
+                <p>ИП Радушевская</p>
+                <p>ИНН: 246109323322</p>
+                <p>+7 931 708-03-31</p>
+                <div class="footer-socials">
+                    <a href="#" title="ВКонтакте"><img src="https://img.icons8.com/ios-filled/30/ffffff/vk-circled.png" alt="VK"></a>
+                    <a href="#" title="Telegram"><img src="https://img.icons8.com/ios-filled/30/ffffff/telegram-app.png" alt="Telegram"></a>
+                    <a href="#" title="Instagram"><img src="https://img.icons8.com/ios-filled/30/ffffff/instagram-new.png" alt="Instagram"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Grand Wardrobe. Все права защищены.</p>
+        </div>
+    </footer>
+    <script src="cart.js"></script>
+</body>
+</html>
